@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Portfolio Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bg"></canvas>
+
+    <header class="glass">
+      <div>
+        <p class="tag">DEMO 3D WEBSITE</p>
+        <h1>Portfolio 3D Animation</h1>
+        <p>
+          Một landing page động với nền không gian 3D, ánh sáng, hạt chuyển
+          động và card project nổi.
+        </p>
+        <div class="actions">
+          <a href="#projects" class="btn primary">Xem project</a>
+          <a href="#about" class="btn">Giới thiệu</a>
+        </div>
+      </div>
+      <div class="orb"></div>
+    </header>
+
+    <main>
+      <section id="projects" class="panel glass">
+        <h2>Featured Projects</h2>
+        <div class="cards">
+          <article>
+            <h3>Galaxy Commerce</h3>
+            <p>UI thương mại với hiệu ứng parallax và chiều sâu.</p>
+          </article>
+          <article>
+            <h3>Neon Dashboard</h3>
+            <p>Dashboard dữ liệu realtime theo phong cách cyber.</p>
+          </article>
+          <article>
+            <h3>Meta Showcase</h3>
+            <p>Landing sản phẩm WebGL tối ưu cho mobile + desktop.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="panel glass about">
+        <h2>About Demo</h2>
+        <p>
+          Dùng Three.js để render torus + stars, kết hợp glassmorphism và hiệu
+          ứng gradient mượt như các trang portfolio 3D hiện đại.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
